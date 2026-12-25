@@ -1,0 +1,41 @@
+{
+  "values": [
+    {
+      "description": "DarkComet is one of the most famous RATs, developed by Jean-Pierre Lesueur in 2008. After being used in the Syrian civil war in 2011, Lesuer decided to stop developing the trojan. Indeed, DarkComet is able to enable control over a compromised system through use of a simple graphic user interface. Ex",
+      "meta": {
+        "refs": [
+          "https://malpedia.caad.fkie.fraunhofer.de/details/win.darkcomet",
+          "http://contagiodump.blogspot.com/2012/06/rat-samples-from-syrian-targeted.html",
+          "https://www.secureworks.com/research/threat-profiles/aluminum-saratoga"
+        ],
+        "synonyms": [
+          "Breut",
+          "Fynloski",
+          "klovbot"
+        ],
+        "type": []
+      },
+      "uuid": "5086a6e0-53b2-4d96-9eb3-a0237da2e591",
+      "value": "DarkComet"
+    },
+    {
+      "description": "WannaCry is ransomware that contains a worm component enabled by the EternalBlue exploit. It attempts to use vulnerabilities in the Windows SMBv1 server to remotely compromise systems, encrypt files, and spread to other hosts. Systems that have installed the MS17-010 patch are not vulnerable to the ",
+      "meta": {
+        "refs": [
+          "https://malpedia.caad.fkie.fraunhofer.de/details/win.wannacryptor",
+          "https://www.flashpoint-intel.com/blog/linguistic-analysis-wannacry-ransomware/",
+          "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2018/03/07170728/Guerrero-Saade-Raiu-VB2017.pdf"
+        ],
+        "synonyms": [
+          "Wana Decrypt0r",
+          "WannaCry",
+          "WannaCrypt",
+          "Wcry"
+        ],
+        "type": []
+      },
+      "uuid": "ad67ff31-2a02-43f9-8b12-7df7e4fcccd6",
+      "value": "WannaCryptor"
+    }
+  ]
+}

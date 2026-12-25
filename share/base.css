@@ -1,0 +1,25 @@
+  :root { color-scheme: dark; --bg: #1c1923; --panel: #221f2a; --raise: #2c2836; --line: #3b3647; --hair: #2a2633; --text: #d8d2e0; --dim: #a59db4; --faint: #8f879e; --pink: #e0a5c3; --purple: #b8a6d9; --red: #dd9aa2; --gold: #d9c08f; --green: #9fc7aa; --blue: #a3b8dd;
+    --mono: ui-monospace, "JetBrains Mono", "DejaVu Sans Mono", monospace; --ui: ui-sans-serif, system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font: 14.5px/1.55 var(--ui); }
+  button, input, select { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
+  input[type=checkbox] { accent-color: var(--pink); width: 15px; height: 15px; margin: 0; }
+  h1, h2, h3, p { margin: 0; }
+  dl { margin: 0; }
+  [hidden] { display: none !important; }
+  .mono { font-family: var(--mono); }
+  .icon { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .src { color: var(--dim); font-size: 13px; }
+  .bad { color: var(--red); } .warn { color: var(--gold); } .good { color: var(--green); }
+  .strong { color: var(--pink); } .some { color: var(--gold); } .weak { color: var(--dim); }
+  .fact { display: grid; grid-template-columns: 158px minmax(0, 1fr); gap: 3px 16px; padding: 6px 0; border-top: 1px solid var(--hair); }
+  .fact:first-of-type { border-top: 0; }
+  .fact dt { color: var(--dim); } .fact dd { margin: 0; overflow-wrap: anywhere; }
+  .fact dd .src { margin-left: 8px; white-space: nowrap; }
+  .means { color: var(--dim); font-size: 13.5px; max-width: 66ch; }
+  .fact dd.means { grid-column: 2; }
+  body.brief .means, body.brief .what { display: none; }
+  .stamp { display: inline-grid; place-items: center; width: 17px; height: 17px; border-radius: 50%; font: 700 11.5px/1 var(--ui); color: #1c1923; background: var(--faint); flex: none; }
+  .stamp.bad { background: var(--red); } .stamp.warn { background: var(--gold); } .stamp.good { background: var(--green); }
+  .bad.stamp, .warn.stamp, .good.stamp { color: #1c1923; }

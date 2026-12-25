@@ -1,0 +1,1169 @@
+[
+  {
+    "reason": "ipv4: malformed value",
+    "ioc": {
+      "type": "ipv4",
+      "value": "192.0.2[.]10",
+      "fields": {
+        "port": 443,
+        "asn": "AS64500",
+        "geo": {
+          "country": "US"
+        }
+      }
+    }
+  },
+  {
+    "reason": "ipv6: malformed value",
+    "ioc": {
+      "type": "ipv6",
+      "value": "2001:db8:::10"
+    }
+  },
+  {
+    "reason": "cidr: malformed value",
+    "ioc": {
+      "type": "cidr",
+      "value": "198.51.100.0/33"
+    }
+  },
+  {
+    "reason": "ip_port: malformed value",
+    "ioc": {
+      "type": "ip_port",
+      "value": "192.0.2.10:70000",
+      "fields": {
+        "protocol": "tcp",
+        "c2_framework": "Cobalt Strike"
+      }
+    }
+  },
+  {
+    "reason": "asn: malformed value",
+    "ioc": {
+      "type": "asn",
+      "value": "64500",
+      "fields": {
+        "number": 64500,
+        "rir": "arin"
+      }
+    }
+  },
+  {
+    "reason": "domain: malformed value",
+    "ioc": {
+      "type": "domain",
+      "value": "bad[.]example[.]com",
+      "fields": {
+        "is_typosquat": true,
+        "impersonates": "Example Corp",
+        "whois": {
+          "registrar": "Example Registrar",
+          "created": "2026-11-30"
+        }
+      }
+    }
+  },
+  {
+    "reason": "host_port: malformed value",
+    "ioc": {
+      "type": "host_port",
+      "value": "c2.example.net"
+    }
+  },
+  {
+    "reason": "onion_address: malformed value",
+    "ioc": {
+      "type": "onion_address",
+      "value": "short.onion"
+    }
+  },
+  {
+    "reason": "url: malformed value",
+    "ioc": {
+      "type": "url",
+      "value": "hxxps://bad.example.com/login.php",
+      "fields": {
+        "status_code": 200,
+        "phishing_kit": "ExampleKit"
+      }
+    }
+  },
+  {
+    "reason": "uri: malformed value",
+    "ioc": {
+      "type": "uri",
+      "value": "no scheme here"
+    }
+  },
+  {
+    "reason": "url_path: malformed value",
+    "ioc": {
+      "type": "url_path",
+      "value": "gate.php"
+    }
+  },
+  {
+    "reason": "mac_address: malformed value",
+    "ioc": {
+      "type": "mac_address",
+      "value": "00-00-5e-00-53-01"
+    }
+  },
+  {
+    "reason": "eui64: malformed value",
+    "ioc": {
+      "type": "eui64",
+      "value": "00:00:5e:00:53:01"
+    }
+  },
+  {
+    "reason": "port: malformed value",
+    "ioc": {
+      "type": "port",
+      "value": "99999/tcp"
+    }
+  },
+  {
+    "reason": "community_id: malformed value",
+    "ioc": {
+      "type": "community_id",
+      "value": "LQU9qZlK",
+      "fields": {
+        "protocols": [
+          "tcp"
+        ]
+      }
+    }
+  },
+  {
+    "reason": "http_header: malformed value",
+    "ioc": {
+      "type": "http_header",
+      "value": "no colon"
+    }
+  },
+  {
+    "reason": "http_method: malformed value",
+    "ioc": {
+      "type": "http_method",
+      "value": "propfind"
+    }
+  },
+  {
+    "reason": "favicon_hash: malformed value",
+    "ioc": {
+      "type": "favicon_hash",
+      "value": "favicon.ico",
+      "fields": {
+        "algorithm": "mmh3"
+      }
+    }
+  },
+  {
+    "reason": "dom_hash: malformed value",
+    "ioc": {
+      "type": "dom_hash",
+      "value": "zz"
+    }
+  },
+  {
+    "reason": "ja3: malformed value",
+    "ioc": {
+      "type": "ja3",
+      "value": "abc"
+    }
+  },
+  {
+    "reason": "ja3s: malformed value",
+    "ioc": {
+      "type": "ja3s",
+      "value": "abc"
+    }
+  },
+  {
+    "reason": "ja4: malformed value",
+    "ioc": {
+      "type": "ja4",
+      "value": "t13d1516h2"
+    }
+  },
+  {
+    "reason": "ja4s: malformed value",
+    "ioc": {
+      "type": "ja4s",
+      "value": "t130200"
+    }
+  },
+  {
+    "reason": "ja4h: malformed value",
+    "ioc": {
+      "type": "ja4h",
+      "value": "ge11cn20enus"
+    }
+  },
+  {
+    "reason": "ja4x: malformed value",
+    "ioc": {
+      "type": "ja4x",
+      "value": "2166164053c1"
+    }
+  },
+  {
+    "reason": "ja4t: malformed value",
+    "ioc": {
+      "type": "ja4t",
+      "value": "64240"
+    }
+  },
+  {
+    "reason": "ja4ssh: malformed value",
+    "ioc": {
+      "type": "ja4ssh",
+      "value": "c76s76"
+    }
+  },
+  {
+    "reason": "jarm: malformed value",
+    "ioc": {
+      "type": "jarm",
+      "value": "2ad2ad"
+    }
+  },
+  {
+    "reason": "hassh: malformed value",
+    "ioc": {
+      "type": "hassh",
+      "value": "abc"
+    }
+  },
+  {
+    "reason": "hassh_server: malformed value",
+    "ioc": {
+      "type": "hassh_server",
+      "value": "abc"
+    }
+  },
+  {
+    "reason": "ssh_host_key: malformed value",
+    "ioc": {
+      "type": "ssh_host_key",
+      "value": "SHA256:abc"
+    }
+  },
+  {
+    "reason": "ssh_public_key: malformed value",
+    "ioc": {
+      "type": "ssh_public_key",
+      "value": "AAAAC3"
+    }
+  },
+  {
+    "reason": "x509_fingerprint: malformed value",
+    "ioc": {
+      "type": "x509_fingerprint",
+      "value": "abc",
+      "fields": {
+        "subject": "CN=bad.example.com",
+        "is_self_signed": true
+      }
+    }
+  },
+  {
+    "reason": "x509_serial: malformed value",
+    "ioc": {
+      "type": "x509_serial",
+      "value": "serial"
+    }
+  },
+  {
+    "reason": "x509_subject: malformed value",
+    "ioc": {
+      "type": "x509_subject",
+      "value": "nothing"
+    }
+  },
+  {
+    "reason": "md5: malformed value",
+    "ioc": {
+      "type": "md5",
+      "value": "d41d8cd98f00b204e9800998ecf8427!"
+    }
+  },
+  {
+    "reason": "sha1: malformed value",
+    "ioc": {
+      "type": "sha1",
+      "value": "da39a3ee5e6b4b0d3255bfef95601890afd8070!"
+    }
+  },
+  {
+    "reason": "sha224: malformed value",
+    "ioc": {
+      "type": "sha224",
+      "value": "abababababababababababababababababababababababababababa!"
+    }
+  },
+  {
+    "reason": "sha256: malformed value",
+    "ioc": {
+      "type": "sha256",
+      "value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85!",
+      "fields": {
+        "name": "invoice.exe",
+        "size": 0
+      }
+    }
+  },
+  {
+    "reason": "sha384: malformed value",
+    "ioc": {
+      "type": "sha384",
+      "value": "abababababababababababababababababababababababababababababababababababababababababababababababa!"
+    }
+  },
+  {
+    "reason": "sha512: malformed value",
+    "ioc": {
+      "type": "sha512",
+      "value": "abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababa!"
+    }
+  },
+  {
+    "reason": "sha512_224: malformed value",
+    "ioc": {
+      "type": "sha512_224",
+      "value": "abababababababababababababababababababababababababababa!"
+    }
+  },
+  {
+    "reason": "sha512_256: malformed value",
+    "ioc": {
+      "type": "sha512_256",
+      "value": "abababababababababababababababababababababababababababababababa!"
+    }
+  },
+  {
+    "reason": "sha3_224: malformed value",
+    "ioc": {
+      "type": "sha3_224",
+      "value": "abababababababababababababababababababababababababababa!"
+    }
+  },
+  {
+    "reason": "sha3_256: malformed value",
+    "ioc": {
+      "type": "sha3_256",
+      "value": "abababababababababababababababababababababababababababababababa!"
+    }
+  },
+  {
+    "reason": "sha3_384: malformed value",
+    "ioc": {
+      "type": "sha3_384",
+      "value": "abababababababababababababababababababababababababababababababababababababababababababababababa!"
+    }
+  },
+  {
+    "reason": "sha3_512: malformed value",
+    "ioc": {
+      "type": "sha3_512",
+      "value": "abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababa!"
+    }
+  },
+  {
+    "reason": "ssdeep: malformed value",
+    "ioc": {
+      "type": "ssdeep",
+      "value": "3:AXGBicFlgVNhBGcL6wCrFQEv:AXGHsNhxLsr2!"
+    }
+  },
+  {
+    "reason": "tlsh: malformed value",
+    "ioc": {
+      "type": "tlsh",
+      "value": "T1ABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABA!"
+    }
+  },
+  {
+    "reason": "imphash: malformed value",
+    "ioc": {
+      "type": "imphash",
+      "value": "d41d8cd98f00b204e9800998ecf8427!"
+    }
+  },
+  {
+    "reason": "impfuzzy: malformed value",
+    "ioc": {
+      "type": "impfuzzy",
+      "value": "24:abc:de!"
+    }
+  },
+  {
+    "reason": "pehash: malformed value",
+    "ioc": {
+      "type": "pehash",
+      "value": "da39a3ee5e6b4b0d3255bfef95601890afd8070!"
+    }
+  },
+  {
+    "reason": "authentihash: malformed value",
+    "ioc": {
+      "type": "authentihash",
+      "value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85!"
+    }
+  },
+  {
+    "reason": "rich_header_hash: malformed value",
+    "ioc": {
+      "type": "rich_header_hash",
+      "value": "d41d8cd98f00b204e9800998ecf8427!"
+    }
+  },
+  {
+    "reason": "telfhash: malformed value",
+    "ioc": {
+      "type": "telfhash",
+      "value": "t1ababababababababababababababababababababababababababababababababababa!"
+    }
+  },
+  {
+    "reason": "gimphash: malformed value",
+    "ioc": {
+      "type": "gimphash",
+      "value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85!"
+    }
+  },
+  {
+    "reason": "symhash: malformed value",
+    "ioc": {
+      "type": "symhash",
+      "value": "d41d8cd98f00b204e9800998ecf8427!"
+    }
+  },
+  {
+    "reason": "cdhash: malformed value",
+    "ioc": {
+      "type": "cdhash",
+      "value": "da39a3ee5e6b4b0d3255bfef95601890afd8070!"
+    }
+  },
+  {
+    "reason": "permhash: malformed value",
+    "ioc": {
+      "type": "permhash",
+      "value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b85!"
+    }
+  },
+  {
+    "reason": "icon_dhash: malformed value",
+    "ioc": {
+      "type": "icon_dhash",
+      "value": "71e8d4b2b2d4e87!"
+    }
+  },
+  {
+    "reason": "sdhash: malformed value",
+    "ioc": {
+      "type": "sdhash",
+      "value": "nope"
+    }
+  },
+  {
+    "reason": "file_name: malformed value",
+    "ioc": {
+      "type": "file_name",
+      "value": "C:\\x\\y.exe"
+    }
+  },
+  {
+    "reason": "unc_path: malformed value",
+    "ioc": {
+      "type": "unc_path",
+      "value": "C:\\x"
+    }
+  },
+  {
+    "reason": "dotnet_guid: malformed value",
+    "ioc": {
+      "type": "dotnet_guid",
+      "value": "1111"
+    }
+  },
+  {
+    "reason": "byte_pattern: malformed value",
+    "ioc": {
+      "type": "byte_pattern",
+      "value": "MZ!!"
+    }
+  },
+  {
+    "reason": "process_tree: malformed value",
+    "ioc": {
+      "type": "process_tree",
+      "value": "winword.exe"
+    }
+  },
+  {
+    "reason": "registry_key: malformed value",
+    "ioc": {
+      "type": "registry_key",
+      "value": "Software\\Run"
+    }
+  },
+  {
+    "reason": "registry_value: malformed value",
+    "ioc": {
+      "type": "registry_value",
+      "value": "Updater",
+      "fields": {
+        "value_name": "Updater",
+        "data": "C:\\x.exe",
+        "data_type": "REG_SZ"
+      }
+    }
+  },
+  {
+    "reason": "systemd_unit: malformed value",
+    "ioc": {
+      "type": "systemd_unit",
+      "value": "example",
+      "fields": {
+        "mechanism": "systemd_service"
+      }
+    }
+  },
+  {
+    "reason": "windows_sid: malformed value",
+    "ioc": {
+      "type": "windows_sid",
+      "value": "S-1"
+    }
+  },
+  {
+    "reason": "com_object: malformed value",
+    "ioc": {
+      "type": "com_object",
+      "value": "1111"
+    }
+  },
+  {
+    "reason": "usb_device: malformed value",
+    "ioc": {
+      "type": "usb_device",
+      "value": "1234:5678"
+    }
+  },
+  {
+    "reason": "volume_serial: malformed value",
+    "ioc": {
+      "type": "volume_serial",
+      "value": "XYZ"
+    }
+  },
+  {
+    "reason": "email_address: malformed value",
+    "ioc": {
+      "type": "email_address",
+      "value": "phish[@]example.com",
+      "fields": {
+        "from_display_name": "IT Support"
+      }
+    }
+  },
+  {
+    "reason": "email_message_id: malformed value",
+    "ioc": {
+      "type": "email_message_id",
+      "value": "abc 123"
+    }
+  },
+  {
+    "reason": "email_header: malformed value",
+    "ioc": {
+      "type": "email_header",
+      "value": "nothing"
+    }
+  },
+  {
+    "reason": "aws_account_id: malformed value",
+    "ioc": {
+      "type": "aws_account_id",
+      "value": "1234",
+      "fields": {
+        "provider": "aws"
+      }
+    }
+  },
+  {
+    "reason": "aws_access_key_id: malformed value",
+    "ioc": {
+      "type": "aws_access_key_id",
+      "value": "AKIA",
+      "fields": {
+        "provider": "aws"
+      }
+    }
+  },
+  {
+    "reason": "aws_arn: malformed value",
+    "ioc": {
+      "type": "aws_arn",
+      "value": "aws:iam"
+    }
+  },
+  {
+    "reason": "azure_tenant_id: malformed value",
+    "ioc": {
+      "type": "azure_tenant_id",
+      "value": "tenant"
+    }
+  },
+  {
+    "reason": "azure_application_id: malformed value",
+    "ioc": {
+      "type": "azure_application_id",
+      "value": "app"
+    }
+  },
+  {
+    "reason": "gcp_project: malformed value",
+    "ioc": {
+      "type": "gcp_project",
+      "value": "A",
+      "fields": {
+        "provider": "gcp"
+      }
+    }
+  },
+  {
+    "reason": "gcp_service_account: malformed value",
+    "ioc": {
+      "type": "gcp_service_account",
+      "value": "svc@example.com"
+    }
+  },
+  {
+    "reason": "user_principal_name: malformed value",
+    "ioc": {
+      "type": "user_principal_name",
+      "value": "user"
+    }
+  },
+  {
+    "reason": "container_image: malformed value",
+    "ioc": {
+      "type": "container_image",
+      "value": "Bad Image!"
+    }
+  },
+  {
+    "reason": "container_digest: malformed value",
+    "ioc": {
+      "type": "container_digest",
+      "value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "reason": "kubernetes_resource: malformed value",
+    "ioc": {
+      "type": "kubernetes_resource",
+      "value": "daemonset"
+    }
+  },
+  {
+    "reason": "saas_webhook: malformed value",
+    "ioc": {
+      "type": "saas_webhook",
+      "value": "discord webhook",
+      "fields": {
+        "platform": "discord"
+      }
+    }
+  },
+  {
+    "reason": "package: malformed value",
+    "ioc": {
+      "type": "package",
+      "value": "examp1e-lib",
+      "fields": {
+        "ecosystem": "npm",
+        "is_typosquat": true,
+        "install_hooks": [
+          "postinstall"
+        ]
+      }
+    }
+  },
+  {
+    "reason": "code_repository: malformed value",
+    "ioc": {
+      "type": "code_repository",
+      "value": "example/bad-repo"
+    }
+  },
+  {
+    "reason": "git_commit: malformed value",
+    "ioc": {
+      "type": "git_commit",
+      "value": "xyz"
+    }
+  },
+  {
+    "reason": "chromium_extension_id: malformed value",
+    "ioc": {
+      "type": "chromium_extension_id",
+      "value": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+      "fields": {
+        "browser_or_ide": "chrome"
+      }
+    }
+  },
+  {
+    "reason": "firefox_extension_id: malformed value",
+    "ioc": {
+      "type": "firefox_extension_id",
+      "value": "addon"
+    }
+  },
+  {
+    "reason": "ide_extension_id: malformed value",
+    "ioc": {
+      "type": "ide_extension_id",
+      "value": "no publisher",
+      "fields": {
+        "browser_or_ide": "vscode"
+      }
+    }
+  },
+  {
+    "reason": "android_package: malformed value",
+    "ioc": {
+      "type": "android_package",
+      "value": "banker"
+    }
+  },
+  {
+    "reason": "ios_bundle_id: malformed value",
+    "ioc": {
+      "type": "ios_bundle_id",
+      "value": "my app"
+    }
+  },
+  {
+    "reason": "apple_team_id: malformed value",
+    "ioc": {
+      "type": "apple_team_id",
+      "value": "abc"
+    }
+  },
+  {
+    "reason": "phone_number: malformed value",
+    "ioc": {
+      "type": "phone_number",
+      "value": "202-555-0123"
+    }
+  },
+  {
+    "reason": "imei: malformed value",
+    "ioc": {
+      "type": "imei",
+      "value": "4901"
+    }
+  },
+  {
+    "reason": "imsi: malformed value",
+    "ioc": {
+      "type": "imsi",
+      "value": "abc"
+    }
+  },
+  {
+    "reason": "iccid: malformed value",
+    "ioc": {
+      "type": "iccid",
+      "value": "1234"
+    }
+  },
+  {
+    "reason": "crypto_wallet: malformed value",
+    "ioc": {
+      "type": "crypto_wallet",
+      "value": "wallet",
+      "fields": {
+        "currency": "BTC"
+      }
+    }
+  },
+  {
+    "reason": "crypto_transaction: malformed value",
+    "ioc": {
+      "type": "crypto_transaction",
+      "value": "0x12",
+      "fields": {
+        "currency": "ETH"
+      }
+    }
+  },
+  {
+    "reason": "telegram_account: malformed value",
+    "ioc": {
+      "type": "telegram_account",
+      "value": "a b",
+      "fields": {
+        "is_bot": true
+      }
+    }
+  },
+  {
+    "reason": "discord_id: malformed value",
+    "ioc": {
+      "type": "discord_id",
+      "value": "user#1234"
+    }
+  },
+  {
+    "reason": "tox_id: malformed value",
+    "ioc": {
+      "type": "tox_id",
+      "value": "AB"
+    }
+  },
+  {
+    "reason": "session_messenger_id: malformed value",
+    "ioc": {
+      "type": "session_messenger_id",
+      "value": "05ab"
+    }
+  },
+  {
+    "reason": "jabber_id: malformed value",
+    "ioc": {
+      "type": "jabber_id",
+      "value": "actor"
+    }
+  },
+  {
+    "reason": "matrix_id: malformed value",
+    "ioc": {
+      "type": "matrix_id",
+      "value": "actor"
+    }
+  },
+  {
+    "reason": "pgp_fingerprint: malformed value",
+    "ioc": {
+      "type": "pgp_fingerprint",
+      "value": "AB"
+    }
+  },
+  {
+    "reason": "ransomware_extension: malformed value",
+    "ioc": {
+      "type": "ransomware_extension",
+      "value": "example"
+    }
+  },
+  {
+    "reason": "iban: malformed value",
+    "ioc": {
+      "type": "iban",
+      "value": "GB33 BUKB"
+    }
+  },
+  {
+    "reason": "bic: malformed value",
+    "ioc": {
+      "type": "bic",
+      "value": "DEU"
+    }
+  },
+  {
+    "reason": "aba_routing_number: malformed value",
+    "ioc": {
+      "type": "aba_routing_number",
+      "value": "0210"
+    }
+  },
+  {
+    "reason": "card_bin: malformed value",
+    "ioc": {
+      "type": "card_bin",
+      "value": "4111111111111111"
+    }
+  },
+  {
+    "reason": "vulnerability: malformed value",
+    "ioc": {
+      "type": "vulnerability",
+      "value": "CVE-21-1",
+      "fields": {
+        "cvss_score": 10.0,
+        "in_kev": true
+      }
+    }
+  },
+  {
+    "reason": "weakness: malformed value",
+    "ioc": {
+      "type": "weakness",
+      "value": "79"
+    }
+  },
+  {
+    "reason": "cpe: malformed value",
+    "ioc": {
+      "type": "cpe",
+      "value": "example"
+    }
+  },
+  {
+    "reason": "attack_technique: malformed value",
+    "ioc": {
+      "type": "attack_technique",
+      "value": "1059",
+      "fields": {
+        "name": "PowerShell"
+      }
+    }
+  },
+  {
+    "reason": "missing type",
+    "ioc": {
+      "value": "x"
+    }
+  },
+  {
+    "reason": "missing value",
+    "ioc": {
+      "type": "domain"
+    }
+  },
+  {
+    "reason": "unknown type",
+    "ioc": {
+      "type": "domainn",
+      "value": "a.com"
+    }
+  },
+  {
+    "reason": "unknown top-level key",
+    "ioc": {
+      "type": "domain",
+      "value": "bad.example.com",
+      "tlpp": "TLP:RED"
+    }
+  },
+  {
+    "reason": "TLP without the TLP: prefix",
+    "ioc": {
+      "type": "domain",
+      "value": "bad.example.com",
+      "tlp": "RED"
+    }
+  },
+  {
+    "reason": "retired TLP:WHITE label",
+    "ioc": {
+      "type": "domain",
+      "value": "bad.example.com",
+      "tlp": "TLP:WHITE"
+    }
+  },
+  {
+    "reason": "confidence over 100",
+    "ioc": {
+      "type": "domain",
+      "value": "bad.example.com",
+      "confidence": 101
+    }
+  },
+  {
+    "reason": "confidence as a word",
+    "ioc": {
+      "type": "domain",
+      "value": "bad.example.com",
+      "confidence": "high"
+    }
+  },
+  {
+    "reason": "timestamp without timezone",
+    "ioc": {
+      "type": "domain",
+      "value": "bad.example.com",
+      "first_seen": "2026-12-01T00:00:00"
+    }
+  },
+  {
+    "reason": "US style date",
+    "ioc": {
+      "type": "domain",
+      "value": "bad.example.com",
+      "first_seen": "12/01/2026"
+    }
+  },
+  {
+    "reason": "field from another type",
+    "ioc": {
+      "type": "domain",
+      "value": "bad.example.com",
+      "fields": {
+        "pe": {}
+      }
+    }
+  },
+  {
+    "reason": "port as a string",
+    "ioc": {
+      "type": "ipv4",
+      "value": "192.0.2.1",
+      "fields": {
+        "port": "443"
+      }
+    }
+  },
+  {
+    "reason": "numeric value",
+    "ioc": {
+      "type": "asn",
+      "value": 64500
+    }
+  },
+  {
+    "reason": "missing required currency",
+    "ioc": {
+      "type": "crypto_wallet",
+      "value": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa"
+    }
+  },
+  {
+    "reason": "ETH address labelled BTC",
+    "ioc": {
+      "type": "crypto_wallet",
+      "value": "0xabababababababababababababababababababab",
+      "fields": {
+        "currency": "BTC"
+      }
+    }
+  },
+  {
+    "reason": "missing rule_format",
+    "ioc": {
+      "type": "detection_rule",
+      "value": "rule x {}"
+    }
+  },
+  {
+    "reason": "missing custom_type",
+    "ioc": {
+      "type": "other",
+      "value": "x"
+    }
+  },
+  {
+    "reason": "missing network",
+    "ioc": {
+      "type": "smart_contract",
+      "value": "0x01"
+    }
+  },
+  {
+    "reason": "relationship with no target",
+    "ioc": {
+      "type": "domain",
+      "value": "bad.example.com",
+      "relationships": [
+        {
+          "relationship_type": "uses"
+        }
+      ]
+    }
+  },
+  {
+    "reason": "single tag instead of a list",
+    "ioc": {
+      "type": "domain",
+      "value": "bad.example.com",
+      "tags": "apt"
+    }
+  },
+  {
+    "reason": "unknown role",
+    "ioc": {
+      "type": "domain",
+      "value": "bad.example.com",
+      "roles": [
+        "c3"
+      ]
+    }
+  },
+  {
+    "reason": "bad ATT&CK ID",
+    "ioc": {
+      "type": "domain",
+      "value": "bad.example.com",
+      "attack": [
+        {
+          "technique_id": "1059"
+        }
+      ]
+    }
+  },
+  {
+    "reason": "md5 with 31 characters",
+    "ioc": {
+      "type": "md5",
+      "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  },
+  {
+    "reason": "defanged url",
+    "ioc": {
+      "type": "url",
+      "value": "https://bad[.]example.com/"
+    }
+  },
+  {
+    "reason": "IP submitted as a domain",
+    "ioc": {
+      "type": "domain",
+      "value": "192.0.2.1"
+    }
+  },
+  {
+    "reason": "null value",
+    "ioc": {
+      "type": "domain",
+      "value": "bad.example.com",
+      "title": null
+    }
+  },
+  {
+    "reason": "IPv4 octet over 255",
+    "ioc": {
+      "type": "ipv4",
+      "value": "256.1.1.1"
+    }
+  },
+  {
+    "reason": "leading zero octet",
+    "ioc": {
+      "type": "ipv4",
+      "value": "192.0.02.1"
+    }
+  },
+  {
+    "reason": "trailing newline",
+    "ioc": {
+      "type": "sha256",
+      "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\n"
+    }
+  },
+  {
+    "reason": "trailing newline on a domain",
+    "ioc": {
+      "type": "domain",
+      "value": "bad.example.com\n"
+    }
+  }
+]

@@ -1,0 +1,141 @@
+{
+  "address": "0x098b716b8aaf21512996dc57eb0615e2383e2f96",
+  "ETH": {
+    "price": {
+      "rate": 1558.2283873726215,
+      "diff": 2.36,
+      "diff7d": 7.35,
+      "ts": 1798154943,
+      "marketCapUsd": 190621432602.16022,
+      "availableSupply": 122332152.42829268,
+      "volume24h": 11403844193.256186,
+      "volDiff1": 26.044824871374544,
+      "volDiff7": 7.68632105470563,
+      "volDiff30": -0.5241330693140185,
+      "diff30d": -7.97536302629463
+    },
+    "balance": 101.80892499211612,
+    "rawBalance": "101808924992116117208"
+  },
+  "tokens": [
+    {
+      "tokenInfo": {
+        "address": "0x3301ee63fb29f863f2333bd4466acb46cd8323e6",
+        "decimals": "18",
+        "lastUpdated": 1798153422,
+        "name": "Akita Inu",
+        "owner": "",
+        "price": {
+          "rate": 0.0000000023495374324217512,
+          "diff": 2.26,
+          "diff7d": 6.04,
+          "ts": 1798154613,
+          "marketCapUsd": 159936.63415513677,
+          "availableSupply": 68071541209830.58,
+          "volume24h": 2.560732873820145,
+          "volDiff1": -71.76519786195892,
+          "volDiff7": 5.73524829808261,
+          "volDiff30": -69.44313899368902,
+          "diff30d": 57.623226151804204,
+          "currency": "USD"
+        },
+        "symbol": "AKITA",
+        "totalSupply": "99999999999999999999000000000001",
+        "holdersCount": 56902,
+        "website": "https://www.akita.network",
+        "ethTransfersCount": 0
+      },
+      "balance": 1.33e+25,
+      "rawBalance": "13300000000000000000000000"
+    },
+    {
+      "tokenInfo": {
+        "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "decimals": "6",
+        "lastUpdated": 1798155063,
+        "name": "Tether USD",
+        "owner": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828",
+        "price": {
+          "rate": 0.9996722522125733,
+          "diff": 0.07,
+          "diff7d": 0.12,
+          "ts": 1798154622,
+          "marketCapUsd": 169871887485.16513,
+          "availableSupply": 169927580873.81927,
+          "volume24h": 52890880673.82073,
+          "volDiff1": 15.868789676576966,
+          "volDiff7": -2.828376106166303,
+          "volDiff30": -2.127564084741934,
+          "diff30d": 0.08731633636533331,
+          "currency": "USD"
+        },
+        "symbol": "USDT",
+        "totalSupply": "80281603379930019",
+        "holdersCount": 15563006,
+        "website": "https://tether.to/",
+        "ethTransfersCount": 0
+      },
+      "balance": 10007,
+      "rawBalance": "10007"
+    },
+    {
+      "tokenInfo": {
+        "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "decimals": "18",
+        "lastUpdated": 1798155063,
+        "name": "WETH",
+        "owner": "",
+        "price": {
+          "rate": 1556.5256135607915,
+          "diff": 2.54,
+          "diff7d": 5.28,
+          "ts": 1798152813,
+          "marketCapUsd": 5253768286.857249,
+          "availableSupply": 3375317.5926469,
+          "volume24h": 968960620.0800024,
+          "volDiff1": 21.336503784088194,
+          "volDiff7": 27.75375509062887,
+          "volDiff30": 8.562138912162226,
+          "diff30d": -8.929509397753378,
+          "currency": "USD"
+        },
+        "symbol": "WETH",
+        "totalSupply": "2200576682359125205888699",
+        "holdersCount": 3335326,
+        "website": "https://weth.io",
+        "ethTransfersCount": 8060407
+      },
+      "balance": 100000000000,
+      "rawBalance": "100000000000"
+    },
+    {
+      "tokenInfo": {
+        "address": "0xdd1ad9a21ce722c151a836373babe42c868ce9a4",
+        "decimals": "18",
+        "lastUpdated": 1798124255,
+        "name": "Universal Basic Income",
+        "owner": "",
+        "price": {
+          "rate": 0.00006453914940973545,
+          "diff": 1.98,
+          "diff7d": -9.47,
+          "ts": 1798152813,
+          "marketCapUsd": 0,
+          "availableSupply": 0,
+          "volume24h": 0,
+          "volDiff1": -100,
+          "volDiff7": -25.698565109504784,
+          "volDiff30": -93.71141471400084,
+          "currency": "USD"
+        },
+        "symbol": "UBI",
+        "totalSupply": "326123473213596619502346307",
+        "holdersCount": 13682,
+        "website": "https://www.proofofhumanity.id",
+        "ethTransfersCount": 0
+      },
+      "balance": 1000000000000000000,
+      "rawBalance": "1000000000000000000"
+    }
+  ]
+}

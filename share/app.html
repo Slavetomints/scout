@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>scout</title>
+<link rel="icon" href="{{ICON}}">
+<style>
+/*base.css*/
+/*app.css*/
+/*timeline.css*/
+</style>
+</head>
+<body class="home">
+<header>
+  <button class="mark" id="logo" title="Start over with an empty search">scout</button>
+  <form id="ask"><input type="search" id="q" autocomplete="off" spellcheck="false" aria-label="Look something up" placeholder="look up anything, or paste a whole report"><span class="guess" id="g" aria-live="polite"></span><button type="button" class="round pickfile" aria-label="Open a file" title="Open a file: a report, an email, a sample"></button></form>
+  <div class="tabs" role="tablist"><button role="tab" id="tcase">Case</button><button role="tab" id="tdash">Dashboard</button><button role="tab" id="tgraph">Graph</button><button role="tab" id="twhen">Timeline</button></div>
+  <select id="mode" aria-label="How careful to be" title="Who gets asked"><option value="all">asks everyone</option><option value="quiet">quiet, no DNS</option><option value="local">local only</option></select>
+  <button id="ai">Investigate</button>
+  <button class="main" id="make">Generate report</button>
+</header>
+<nav aria-label="This case"><h2><span id="casename"></span><button class="quiet" id="other">other cases</button></h2><div id="trail"></div></nav>
+<main>
+  <div id="home">
+    <h1>scout</h1>
+    <form id="ask0"><input type="search" id="q0" autofocus autocomplete="off" spellcheck="false" aria-label="Look something up" placeholder="look up anything"><span class="guess" id="g0" aria-live="polite"></span><button type="button" class="round pickfile" aria-label="Open a file" title="Open a file: a report, an email, a sample"></button></form>
+    <p>Domains, addresses, hashes, wallets, CVEs, crews, commands, {{KINDS}} kinds of thing in all. Paste a whole report, or drop a PDF, an email or a sample. It never touches what you give it.</p>
+    <div id="cases"></div>
+    <div id="news"></div>
+  </div>
+  <div id="case" hidden></div>
+  <div id="dash" hidden></div>
+  <div id="graph" hidden>
+    <h1 class="off">Graph</h1>
+    <canvas id="c" tabindex="0" aria-label="The case as a graph. The dashboard says the same in words."></canvas>
+    <div class="bar">
+      <input type="search" id="find" placeholder="find in the graph" aria-label="Find in the graph">
+      <select id="layout" aria-label="Layout"><option value="loose">loose</option><option value="tree">tree</option><option value="rings">rings</option><option value="yours">yours</option></select>
+      <label><input type="checkbox" id="words"> label the lines</label>
+      <label><input type="checkbox" id="lone" checked> single leads</label>
+      <label><input type="checkbox" id="commons"> what everyone shares</label>
+      <button id="keep" title="Remember where every dot is. After that, dragging one saves by itself.">Keep this arrangement</button>
+      <button id="shoot" title="Saves a picture and copies it">Copy as picture</button>
+      <button id="unhide" hidden>Show hidden</button>
+    </div>
+    <p class="hint">Click a dot to read it, double-click to look it up. Shift-drag or ctrl-click picks several.</p>
+    <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button><button id="zfit" aria-label="Fit it all" title="Fit it all">&#x2922;</button></div>
+    <aside id="side" aria-label="What's picked" hidden></aside>
+  </div>
+  <div id="when" hidden><h1 class="off">Timeline</h1><div id="lanes"></div><div id="together"></div></div>
+</main>
+<div id="menu" role="menu" hidden></div>
+<dialog id="report">
+  <h2>Generate a report</h2>
+  <input type="text" id="rtitle" aria-label="Title" placeholder="title">
+  <div id="pick"></div>
+  <label><input type="checkbox" id="rexplain" checked> start with everything explained (the reader can switch it)</label>
+  <label><input type="checkbox" id="rgraph" checked> include the graph</label>
+  <label><input type="checkbox" id="rtime" checked> include the timeline</label>
+  <div class="end"><button class="quiet" id="rno">Cancel</button><button id="rioc" title="In the ioc.schema.json format">IOC list</button><button id="rmd">Markdown</button><button class="main" id="rgo">Generate</button></div>
+</dialog>
+<dialog id="aibox" class="wide">
+  <h2>Have Claude work this case</h2>
+  <textarea id="aiq" aria-label="What to find out" placeholder="Who is most likely behind this, how does it fit together, and what would settle it?"></textarea>
+  <label>Let it look up <select id="ain" aria-label="How many lookups"><option value="0">nothing new</option><option value="10">up to 10 more things</option><option value="25">up to 25 more things</option><option value="50">up to 50 more things</option></select></label>
+  <label><input type="checkbox" id="ainotes"> show it my notes, verdicts and alignments (left out, its answer isn't led by yours)</label>
+  <p class="src" id="aisays"></p>
+  <label id="aitlp" hidden><input type="checkbox" id="aisure"> <span></span></label>
+  <div class="end"><button class="quiet" id="aino">Cancel</button><button class="main" id="aigo">Start</button></div>
+</dialog>
+<dialog id="casebox" class="wide">
+  <h2>Cases</h2>
+  <form id="newcase"><input type="text" id="cname" aria-label="Name of a new case" placeholder="start a new one, give it a name"></form>
+  <div id="caselist" style="margin-top:14px;max-height:50vh;overflow-y:auto"></div>
+  <div class="end"><button class="quiet" id="cdel">Delete this case</button><button class="quiet" id="cno">Close</button></div>
+</dialog>
+<dialog id="help" class="wide">
+  <h2>Keys</h2>
+  <dl class="keys"><dt>/</dt><dd>search</dd><dt>1 2 3 4</dt><dd>case, dashboard, graph, timeline</dd><dt>j k</dt><dd>next and previous on the left</dd><dt>alt left, alt right</dt><dd>back and forward</dd><dt>i</dt><dd>have Claude investigate</dd><dt>r</dt><dd>generate the report</dd><dt>e</dt><dd>explain things, or just the facts</dd><dt>?</dt><dd>this</dd><dt>arrows, + -, 0</dt><dd>on the graph: move, zoom, fit it all</dd></dl>
+  <div class="end"><button class="quiet" id="hno">Close</button></div>
+</dialog>
+<datalist id="names"></datalist>
+<input type="file" id="file" hidden>
+<div id="drop" hidden>Drop it here<p>It's read on this machine and goes nowhere. A program is only hashed.</p></div>
+<div id="toast" role="status" hidden></div>
+<script nonce="{{NONCE}}">
+'use strict'
+/*look.js*/
+/*graph.js*/
+/*timeline.js*/
+/*app.js*/
+</script>
+</body>
+</html>

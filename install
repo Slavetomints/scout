@@ -1,0 +1,60 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# Puts scout in ~/.local: the program, the command and a menu entry. No sudo, no gems.
+# ./install --remove takes those three away again and leaves your cases and settings alone.
+
+require 'fileutils'
+require 'rbconfig'
+
+HOME = Dir.home
+DATA = ENV['XDG_DATA_HOME'] || File.join(HOME, '.local', 'share')
+APP = File.join(HOME, '.local', 'lib', 'scout')
+COMMAND = File.join(HOME, '.local', 'bin', 'scout')
+ENTRY = File.join(DATA, 'applications', 'scout.desktop')
+
+if ARGV == ['--remove']
+  FileUtils.rm_r(APP) if File.file?(File.join(APP, 'lib', 'scout', 'cli.rb'))
+  [COMMAND, ENTRY].each { |f| FileUtils.rm_f(f) if File.file?(f) && File.read(f).include?('scout') }
+  puts 'scout is gone. Your cases are still in ' + File.join(DATA, 'scout')
+  exit
+end
+abort 'scout needs Ruby 3.1 or newer' if RUBY_VERSION < '3.1'
+if File.exist?(COMMAND) && !File.read(COMMAND).include?(APP)
+  abort "there's already another scout at #{COMMAND}, so nothing was installed"
+end
+
+here = __dir__
+new = "#{APP}.new"
+FileUtils.rm_rf(new)
+FileUtils.mkdir_p(new)
+%w[bin lib share schema test config.example.yml README.md install].each { |f| FileUtils.cp_r(File.join(here, f), new) }
+FileUtils.rm_r(APP) if File.file?(File.join(APP, 'lib', 'scout', 'cli.rb'))
+FileUtils.mv(new, APP)
+
+# A menu entry doesn't get rbenv's PATH, so the command names the ruby that works.
+FileUtils.mkdir_p(File.dirname(COMMAND))
+File.write(COMMAND, <<~SH)
+  #!/bin/sh
+  ruby="#{RbConfig.ruby}"
+  [ -x "$ruby" ] || ruby=ruby
+  exec "$ruby" "#{APP}/bin/scout" "$@"
+SH
+File.chmod(0o755, COMMAND)
+
+FileUtils.mkdir_p(File.dirname(ENTRY))
+File.write(ENTRY, <<~DESKTOP)
+  [Desktop Entry]
+  Type=Application
+  Name=scout
+  Comment=Look up any indicator
+  Exec=#{COMMAND} window
+  Terminal=false
+  StartupWMClass=scout
+  Icon=#{APP}/share/scout.svg
+  Categories=Utility;Security;
+  Keywords=ioc;domain;ip;hash;wallet;osint;
+DESKTOP
+
+puts 'Installed. Run scout for the terminal, or open it from the menu for the window.'
+puts "#{File.dirname(COMMAND)} isn't on your PATH yet, so add it first." unless ENV['PATH'].to_s.split(':').include?(File.dirname(COMMAND))

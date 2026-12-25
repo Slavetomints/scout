@@ -1,0 +1,29 @@
+{
+  "messages": [],
+  "see_also": [],
+  "version": "2.1",
+  "data_call_name": "abuse-contact-finder",
+  "data_call_status": "supported",
+  "cached": true,
+  "expiry": "2026-12-25T07:58:54.886510",
+  "query_id": "20261224233240-ceb38a8b-1605-429c-9e68-4254782b7c5e",
+  "process_time": 4,
+  "server_id": "app163",
+  "build_version": "v0.13.4-2026.12.24",
+  "pipeline": "1595735",
+  "status": "ok",
+  "status_code": 200,
+  "time": "2026-12-24T23:32:40.224832",
+  "data": {
+    "abuse_contacts": [
+      "helpdesk@apnic.net"
+    ],
+    "authoritative_rir": "apnic",
+    "latest_time": "2026-12-24T07:58:54",
+    "earliest_time": "2026-12-24T07:58:54",
+    "parameters": {
+      "resource": "1.1.1.1",
+      "cache": null
+    }
+  }
+}

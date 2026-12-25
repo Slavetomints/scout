@@ -1,0 +1,30 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com.",
+      "type": 1
+    }
+  ],
+  "Answer": [
+    {
+      "name": "iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com.",
+      "type": 1,
+      "TTL": 300,
+      "data": "104.16.167.228"
+    },
+    {
+      "name": "iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com.",
+      "type": 1,
+      "TTL": 300,
+      "data": "104.16.166.228"
+    }
+  ],
+  "edns_client_subnet": "0.0.0.0/0",
+  "Comment": "Response from 172.64.33.77."
+}

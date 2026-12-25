@@ -1,0 +1,24 @@
+{
+  "cpes": [
+    "cpe:/a:cloudflare:cloudflare"
+  ],
+  "hostnames": [
+    "mater.org.au",
+    "hisec.huawei.com",
+    "materguest.mater.org.au",
+    "one.one.one.one"
+  ],
+  "ip": "1.1.1.1",
+  "ports": [
+    53,
+    80,
+    443,
+    2082,
+    2087,
+    8080
+  ],
+  "tags": [
+    "pqc"
+  ],
+  "vulns": []
+}

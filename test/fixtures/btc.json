@@ -1,0 +1,17 @@
+{
+  "address": "13AM4VW2dhxYgXeQepoHkHSQuy6NgaEb94",
+  "chain_stats": {
+    "funded_txo_count": 143,
+    "funded_txo_sum": 2007453352,
+    "spent_txo_count": 128,
+    "spent_txo_sum": 1974510304,
+    "tx_count": 145
+  },
+  "mempool_stats": {
+    "funded_txo_count": 0,
+    "funded_txo_sum": 0,
+    "spent_txo_count": 0,
+    "spent_txo_sum": 0,
+    "tx_count": 0
+  }
+}

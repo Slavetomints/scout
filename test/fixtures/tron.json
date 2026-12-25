@@ -1,0 +1,13 @@
+{
+  "data": [
+    {
+      "balance": 1101072713437,
+      "address": "41a614f803b6fd780986a42c78ec9c7f77e6ded13c"
+    }
+  ],
+  "meta": {
+    "at": 1798155098016,
+    "page_size": 1
+  },
+  "success": true
+}

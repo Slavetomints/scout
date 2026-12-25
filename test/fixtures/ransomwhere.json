@@ -1,0 +1,22 @@
+{
+  "result": [
+    {
+      "address": "17TMc2UkVRSga2yYvuxSD9Q1XyB2EPRjTF",
+      "balance": 126686348,
+      "blockchain": "bitcoin",
+      "createdAt": "2021-07-08T06:43:08.978Z",
+      "updatedAt": "2021-09-22T20:53:57.424Z",
+      "family": "Netwalker (Mailto)",
+      "balanceUSD": 9196.348160864178
+    },
+    {
+      "address": "13AM4VW2dhxYgXeQepoHkHSQuy6NgaEb94",
+      "balance": 2007353352,
+      "blockchain": "bitcoin",
+      "createdAt": "2021-07-08T06:43:10.958Z",
+      "updatedAt": "2021-09-22T20:54:02.347Z",
+      "family": "WannaCry",
+      "balanceUSD": 38664.38566044513
+    }
+  ]
+}

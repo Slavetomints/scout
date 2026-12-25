@@ -1,0 +1,12 @@
+{
+  "vulnerabilities": [
+    {
+      "cveID": "CVE-2020-29583",
+      "vendorProject": "Zyxel",
+      "product": "Multiple Products",
+      "dateAdded": "2021-11-03",
+      "dueDate": "2022-05-03",
+      "knownRansomwareCampaignUse": "Unknown"
+    }
+  ]
+}

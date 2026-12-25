@@ -1,0 +1,64 @@
+[
+  {
+    "name": "lockbit3",
+    "altname": null,
+    "description": "LockBit, also recognized as LockBit Black or Lockbit 3.0, is one of the largest Ransomware Groups in the world and has orchestrated extensive cyberattacks across various industries, impacting thousands of organizations globally with its relentless and adaptive strategies.",
+    "locations": [
+      {
+        "available": false,
+        "fqdn": "lockbitapt5x4zkjbcqmz6frdhecqqgadevyiwqxukksspnlidyvd7qd.onion",
+        "title": "Title",
+        "type": "DLS"
+      },
+      {
+        "available": true,
+        "fqdn": "lockbit33chewwx25efq6dgkhkw4u7nefudq4ijkuamjfd7x73on6dyd.onion",
+        "title": "LockBit - Leaked",
+        "type": "DLS"
+      },
+      {
+        "available": false,
+        "fqdn": "lockbitapt2yfbt7lchxejug47kmqvqqxvvjpqkmevv4l3azl3gy6pyd.onion",
+        "title": "Title",
+        "type": "DLS"
+      },
+      {
+        "available": false,
+        "fqdn": "lockbitapt72iw55njgnqpymggskg5yp75ry7rirtdg4m7i42artsbqd.onion",
+        "title": "Title",
+        "type": "DLS"
+      }
+    ]
+  },
+  {
+    "name": "play",
+    "altname": null,
+    "description": "Initially observed in June 2022, the Play ransomware (a.k.a PlayCrypt) operates through double extortion, targeting numerous organizations in Latin America. Its Initial Access method is quite similar to other ransomwares, involving attacks such as Phishing, Exposed Services to the Internet, and Valid Account compromises.<br> <br> On April 19, 2023, the security company Symantec published two new tools developed by the Play group. These tools allow the malicious actor to enumerate and exfiltrate data from the internal network. The post mentions the following: 'Play threat actors use the .NET infostealer to enumerate software and services via WMI, WinRM, Remote Registry, and Remote Service. The malware checks for the existence of security and backup software, as well as remote administration tools and other programs, saving the information in .CSV files that are compressed into a .ZIP file for later manual exfiltration by threat actors.'Source: https://github.com/crocodyli/ThreatActors-TTPs",
+    "locations": [
+      {
+        "available": false,
+        "fqdn": "eppsldmcnv3ylabsx5srvf36wnk6jrowg6x4unxclv55rnu4kf5436yd.onion",
+        "title": "",
+        "type": "Files"
+      },
+      {
+        "available": true,
+        "fqdn": "x6zdxw6vt3gtpv35yqloydttvfvwyrju3opkmp4xejmlfxto7ahgnpyd.onion",
+        "title": "403 Forbidden",
+        "type": "Files"
+      },
+      {
+        "available": true,
+        "fqdn": "ipi4tiumgzjsym6pyuzrfqrtwskokxokqannmd6sa24shvr7x5kxdvqd.onion",
+        "title": "PLAY NEWS",
+        "type": "DLS"
+      },
+      {
+        "available": true,
+        "fqdn": "b3pzp6qwelgeygmzn6awkduym6s4gxh6htwxuxeydrziwzlx63zergyd.onion",
+        "title": "403 Forbidden",
+        "type": "Files"
+      }
+    ]
+  }
+]

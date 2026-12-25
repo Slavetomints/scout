@@ -1,0 +1,107 @@
+{
+  "validation": [],
+  "pulse_info": {
+    "count": 50,
+    "pulses": [
+      {
+        "name": "WannaCry Indicators",
+        "created": "2026-03-26T16:09:50.533000",
+        "adversary": "WannaCry",
+        "malware_families": [],
+        "tags": [
+          "ransomware"
+        ],
+        "indicator_count": 885,
+        "author": {
+          "username": "trainingstudent"
+        }
+      },
+      {
+        "name": "Distributed Credential Exhaustion & C2 Orchestration via Golang-Based StealthWorker (ELF.Agent-VW)",
+        "created": "2026-02-16T06:36:24.788000",
+        "adversary": "StealthWorker/GoBrut (The adversary demonstrates advanced telemetry suppression within specialized s",
+        "malware_families": [
+          {
+            "id": "Malware Family: StealthWorker / GoBrut",
+            "display_name": "Malware Family: StealthWorker / GoBrut",
+            "target": "/malware/Malware Family: StealthWorker / GoBrut"
+          },
+          {
+            "id": "MD5 Hash: f8add7e7161460ea2b1970cf4ca535bf",
+            "display_name": "MD5 Hash: f8add7e7161460ea2b1970cf4ca535bf",
+            "target": null
+          }
+        ],
+        "tags": [
+          "Obfuscation: XOR-based String Encryption (0x20)",
+          "T1110.001 (Brute Force: Password Guessing)",
+          "Primary Hash (SHA256): cd3989830da99a69380901769fd78902efb3cd8ba",
+          "MD5 Hash: f8add7e7161460ea2b1970cf4ca535bf",
+          "#PotentialUS-Origin_FalseFlag_Obfuscation"
+        ],
+        "indicator_count": 33148,
+        "author": {
+          "username": "msudosos"
+        }
+      },
+      {
+        "name": "This is the new malware",
+        "created": "2026-03-15T14:28:14.915000",
+        "adversary": "WannaCry Ransomware Group",
+        "malware_families": [],
+        "tags": [
+          "Ramsomware",
+          "WannaCry"
+        ],
+        "indicator_count": 3,
+        "author": {
+          "username": "AkshatSaxena192"
+        }
+      },
+      {
+        "name": "WannaCry Ransomware Threat Intelligence Indicators",
+        "created": "2026-03-12T05:38:27.934000",
+        "adversary": "",
+        "malware_families": [],
+        "tags": [],
+        "indicator_count": 2,
+        "author": {
+          "username": "ritikb7875"
+        }
+      },
+      {
+        "name": "Malware Detection",
+        "created": "2026-03-12T05:54:59.168000",
+        "adversary": "",
+        "malware_families": [],
+        "tags": [],
+        "indicator_count": 2,
+        "author": {
+          "username": "Rishiraj"
+        }
+      },
+      {
+        "name": "WannaCry",
+        "created": "2026-03-12T05:43:08.106000",
+        "adversary": "",
+        "malware_families": [],
+        "tags": [],
+        "indicator_count": 3,
+        "author": {
+          "username": "Anubhab__"
+        }
+      },
+      {
+        "name": "WannaCRY Malware",
+        "created": "2026-03-12T05:42:17.412000",
+        "adversary": "",
+        "malware_families": [],
+        "tags": [],
+        "indicator_count": 3,
+        "author": {
+          "username": "Pritam@123"
+        }
+      }
+    ]
+  }
+}

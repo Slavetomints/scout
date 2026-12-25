@@ -1,0 +1,5 @@
+# Notes and leftovers
+*.swp
+*~
+.DS_Store
+/tmp/

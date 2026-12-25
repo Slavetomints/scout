@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "description": "Ransomware",
+      "meta": {
+        "extensions": [
+          ".braincrypt"
+        ],
+        "payment-method": "Email",
+        "ransomnotes-filenames": [
+          "!!! HOW TO DECRYPT FILES !!!.txt"
+        ],
+        "refs": [
+          "https://download.bleepingcomputer.com/demonslay335/BrainCryptDecrypter.zip",
+          "https://twitter.com/PolarToffee/status/811249250285842432",
+          "http://id-ransomware.blogspot.com/2016/12/braincrypt-ransomware.html"
+        ],
+        "synonyms": [
+          "BrainCrypt"
+        ]
+      },
+      "uuid": "97673387-75ae-4da4-9a5f-38773f2492e7",
+      "value": "Trojan"
+    },
+    {
+      "description": "CyberSplitter variant",
+      "meta": {
+        "extensions": [
+          ".Isis"
+        ],
+        "payment-method": "Bitcoin",
+        "price": "0.5",
+        "ransomnotes-refs": [
+          "https://www.bleepstatic.com/images/news/columns/week-in-ransomware/2017/august/25/DHvM552WsAAuDbi[1].jpg"
+        ],
+        "refs": [
+          "https://twitter.com/struppigel/status/899537940539478016"
+        ]
+      },
+      "uuid": "1fe6c23b-863e-49e4-9439-aa9e999aa2e1",
+      "value": "Trojan Dz"
+    }
+  ]
+}

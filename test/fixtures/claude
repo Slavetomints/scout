@@ -1,0 +1,25 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# Stands in for the claude command: starts the tools it was given, and does what FAKE_PLAN says.
+require 'json'
+require 'open3'
+
+args = ARGV.dup
+File.write(ENV['FAKE_LOG'], JSON.generate(args: args, asked: $stdin.read, env: ENV.keys.grep(/CLAUDE|AI_AGENT/), dir: Dir.pwd)) if ENV['FAKE_LOG']
+server = JSON.parse(File.read(args[args.index('--mcp-config') + 1])).dig('mcpServers', 'scout')
+puts JSON.generate(type: 'system', subtype: 'init', model: 'claude-fake-1', tools: ['mcp__scout__case_overview', *ENV['FAKE_TOOLS'].to_s.split(',')])
+$stdout.flush
+Open3.popen2(server['env'], server['command'], *server['args']) do |tell, hear, _|
+  n = 0
+  ask = lambda do |method, params = {}|
+    tell.puts JSON.generate(jsonrpc: '2.0', id: n += 1, method: method, params: params)
+    tell.flush
+    JSON.parse(hear.gets)['result']
+  end
+  tool = ->(name, a = {}) { ask['tools/call', { name: name, arguments: a }].then { |r| [JSON.parse(r.dig('content', 0, 'text')), r['isError']] } }
+  ask['initialize', { protocolVersion: '2025-06-18' }]
+  log = eval(File.read(ENV['FAKE_PLAN'])).call(tool, ask) # rubocop:disable Security/Eval
+  File.write("#{ENV['FAKE_LOG']}.out", JSON.generate(log)) if ENV['FAKE_LOG']
+end
+puts JSON.generate(type: 'result', subtype: 'success', is_error: false, result: 'bye', total_cost_usd: 0.12)

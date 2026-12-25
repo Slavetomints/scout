@@ -1,0 +1,96 @@
+{
+  "results": [
+    {
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+        "apexDomain": "iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+        "time": "2026-12-18T15:26:04.981Z",
+        "uuid": "01a289c2-5d13-77ec-8e87-86d89152f8bc",
+        "url": "http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com/"
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.16.167.228",
+        "apexDomainAgeDays": 3506,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Sinkholed by Kryptos Logic",
+        "url": "http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com/",
+        "domainAgeDays": 3506,
+        "domain": "www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+        "apexDomain": "iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "status": "200"
+      }
+    },
+    {
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+        "apexDomain": "iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+        "time": "2026-12-17T14:46:51.052Z",
+        "uuid": "01a28478-1d37-77d9-9081-18dc40437ca8",
+        "url": "http://iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com/"
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "https-only",
+        "ip": "104.16.167.228",
+        "apexDomainAgeDays": 3505,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Sinkholed by Kryptos Logic",
+        "url": "https://iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 46,
+        "domainAgeDays": 3505,
+        "tlsValidFrom": "2026-10-31T15:40:36.000Z",
+        "domain": "iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+        "apexDomain": "iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      }
+    },
+    {
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+        "apexDomain": "iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+        "time": "2026-12-16T16:51:34.261Z",
+        "uuid": "01a27fc3-e844-7024-9858-3852d6083cd8",
+        "url": "http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com/"
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "https-only",
+        "ip": "104.16.166.228",
+        "apexDomainAgeDays": 3504,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Sinkholed by Kryptos Logic",
+        "url": "https://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 46,
+        "domainAgeDays": 3504,
+        "tlsValidFrom": "2026-10-31T15:40:36.000Z",
+        "domain": "www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+        "apexDomain": "iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      }
+    }
+  ],
+  "total": 42,
+  "took": 1064,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

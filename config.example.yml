@@ -1,0 +1,30 @@
+# scout's settings. Everything here is optional.
+
+# How careful to be by default. m changes it on the screen, -q and -l for one lookup.
+#   all    ask everyone
+#   quiet  no DNS, so nothing reaches a domain's own name servers
+#   local  ask nobody, only check the lists on this machine
+mode: all
+
+# Free keys that open up three more sources. A value can be the key itself or where it is
+# in 1Password, like op://Private/VirusTotal/credential, which scout reads when it needs it.
+#   otx         https://otx.alienvault.com   (works without; a key adds old DNS)
+#   abusech     https://auth.abuse.ch        (ThreatFox, URLhaus, MalwareBazaar)
+#   virustotal  https://www.virustotal.com
+keys:
+  otx: ''
+  abusech: ''
+  virustotal: ''
+
+# Sources never to ask, by name ("scout sources" lists them).
+# skip: [urlscan, wayback]
+skip: []
+
+# Who investigates when you ask it to ("Investigate" in the window, or scout investigate).
+# It uses the claude command and its login. The model can be opus, sonnet, haiku or fable, or a
+# full name; effort is low, medium, high, xhigh or max; lookups is the most it may do.
+ai:
+  command: claude
+  model: opus
+  effort: medium
+  lookups: 25

@@ -1,0 +1,168 @@
+{
+  "values": [
+    {
+      "description": "Adversaries may attempt to bypass multi-factor authentication (MFA) mechanisms and gain access to accounts by generating MFA requests sent to users.\n\nAdversaries in possession of credentials to [Valid Accounts](https://attack.mitre.org/techniques/T1078) may be unable to complete the login process if",
+      "meta": {
+        "external_id": "T1621",
+        "kill_chain": [
+          "attack-Windows:credential-access",
+          "attack-Linux:credential-access",
+          "attack-macOS:credential-access",
+          "attack-IaaS:credential-access",
+          "attack-SaaS:credential-access",
+          "attack-Office-Suite:credential-access",
+          "attack-Identity-Provider:credential-access"
+        ],
+        "mitre_data_sources": [
+          "Application Log: Application Log Content",
+          "Logon Session: Logon Session Creation",
+          "Logon Session: Logon Session Metadata",
+          "User Account: User Account Authentication"
+        ],
+        "mitre_platforms": [
+          "Windows",
+          "Linux",
+          "macOS",
+          "IaaS",
+          "SaaS",
+          "Office Suite",
+          "Identity Provider"
+        ],
+        "refs": [
+          "https://attack.mitre.org/techniques/T1621",
+          "https://portswigger.net/daily-swig/mfa-fatigue-attacks-users-tricked-into-allowing-device-access-due-to-overload-of-push-notifications",
+          "https://therecord.media/russian-hackers-bypass-2fa-by-annoying-victims-with-repeated-push-notifications/"
+        ]
+      },
+      "uuid": "954a1639-f2d6-407d-aef3-4917622ca493",
+      "value": "Multi-Factor Authentication Request Generation - T1621"
+    },
+    {
+      "description": "Adversaries may exfiltrate data to a cloud storage service rather than over their primary command and control channel. Cloud storage services allow for the storage, edit, and retrieval of data from a remote cloud storage server over the Internet.\n\nExamples of cloud storage services include Dropbox a",
+      "meta": {
+        "external_id": "T1567.002",
+        "kill_chain": [
+          "attack-ESXi:exfiltration",
+          "attack-Linux:exfiltration",
+          "attack-macOS:exfiltration",
+          "attack-Windows:exfiltration"
+        ],
+        "mitre_data_sources": [
+          "Command: Command Execution",
+          "File: File Access",
+          "Network Traffic: Network Connection Creation",
+          "Network Traffic: Network Traffic Content",
+          "Network Traffic: Network Traffic Flow"
+        ],
+        "mitre_platforms": [
+          "ESXi",
+          "Linux",
+          "macOS",
+          "Windows"
+        ],
+        "refs": [
+          "https://attack.mitre.org/techniques/T1567/002"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "40597f16-0963-4249-bf4c-ac93b7fb9807",
+          "type": "subtechnique-of"
+        }
+      ],
+      "uuid": "bf1b6176-597c-4600-bfcd-ac989670f96b",
+      "value": "Exfiltration to Cloud Storage - T1567.002"
+    },
+    {
+      "description": "Adversaries may steal data by exfiltrating it over an existing command and control channel. Stolen data is encoded into the normal communications channel using the same protocol as command and control communications.(Citation: C2 FRAMEWORKS)",
+      "meta": {
+        "external_id": "T1041",
+        "kill_chain": [
+          "attack-ESXi:exfiltration",
+          "attack-Linux:exfiltration",
+          "attack-macOS:exfiltration",
+          "attack-Windows:exfiltration"
+        ],
+        "mitre_data_sources": [
+          "Command: Command Execution",
+          "File: File Access",
+          "Network Traffic: Network Connection Creation",
+          "Network Traffic: Network Traffic Content",
+          "Network Traffic: Network Traffic Flow"
+        ],
+        "mitre_platforms": [
+          "ESXi",
+          "Linux",
+          "macOS",
+          "Windows"
+        ],
+        "refs": [
+          "https://attack.mitre.org/techniques/T1041",
+          "https://www.redfoxsec.com/blog/introduction-to-c2-frameworks-how-attackers-control-compromised-systems"
+        ]
+      },
+      "uuid": "92d7da27-2d91-488e-a00c-059dc162766d",
+      "value": "Exfiltration Over C2 Channel - T1041"
+    },
+    {
+      "description": "Adversaries may look for details about the network configuration and settings, such as IP and/or MAC addresses, of systems they access or through information discovery of remote systems. Several operating system administration utilities exist that can be used to gather this information. Examples inc",
+      "meta": {
+        "external_id": "T1016",
+        "kill_chain": [
+          "attack-ESXi:discovery",
+          "attack-Linux:discovery",
+          "attack-macOS:discovery",
+          "attack-Network-Devices:discovery",
+          "attack-Windows:discovery"
+        ],
+        "mitre_data_sources": [
+          "Command: Command Execution",
+          "Process: OS API Execution",
+          "Process: Process Creation",
+          "Script: Script Execution"
+        ],
+        "mitre_platforms": [
+          "ESXi",
+          "Linux",
+          "macOS",
+          "Network Devices",
+          "Windows"
+        ],
+        "refs": [
+          "https://attack.mitre.org/techniques/T1016",
+          "https://www.mandiant.com/resources/apt41-initiates-global-intrusion-campaign-using-multiple-exploits",
+          "https://www.trellix.com/en-au/blogs/research/ransomhouse-am-see/"
+        ]
+      },
+      "uuid": "707399d6-ab3e-4963-9315-d9d3818cd6a0",
+      "value": "System Network Configuration Discovery - T1016"
+    },
+    {
+      "description": "Adversaries may access data from cloud storage.\n\nMany IaaS providers offer solutions for online data object storage such as Amazon S3, Azure Storage, and Google Cloud Storage. Similarly, SaaS enterprise platforms such as Office 365 and Google Workspace provide cloud-based document storage to users t",
+      "meta": {
+        "external_id": "T1530",
+        "kill_chain": [
+          "attack-IaaS:collection",
+          "attack-Office-Suite:collection",
+          "attack-SaaS:collection"
+        ],
+        "mitre_data_sources": [
+          "Cloud Service: Cloud Service Metadata",
+          "Cloud Storage: Cloud Storage Access"
+        ],
+        "mitre_platforms": [
+          "IaaS",
+          "Office Suite",
+          "SaaS"
+        ],
+        "refs": [
+          "https://attack.mitre.org/techniques/T1530",
+          "https://aws.amazon.com/premiumsupport/knowledge-center/secure-s3-resources/",
+          "https://cloud.google.com/storage/docs/best-practices"
+        ]
+      },
+      "uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+      "value": "Data from Cloud Storage - T1530"
+    }
+  ]
+}

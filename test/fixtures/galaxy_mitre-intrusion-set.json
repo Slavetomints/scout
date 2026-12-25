@@ -1,0 +1,330 @@
+{
+  "values": [
+    {
+      "description": "[Scattered Spider](https://attack.mitre.org/groups/G1015) is a native English-speaking cybercriminal group active since at least 2022. (Citation: CrowdStrike Scattered Spider Profile) (Citation: MSTIC Octo Tempest Operations October 2023) The group initially targeted customer relationship management",
+      "meta": {
+        "external_id": "G1015",
+        "refs": [
+          "https://attack.mitre.org/groups/G1015",
+          "https://cloud.google.com/blog/topics/threat-intelligence/defending-vsphere-from-unc3944",
+          "https://cloud.google.com/blog/topics/threat-intelligence/unc3944-proactive-hardening-recommendations"
+        ],
+        "synonyms": [
+          "Scattered Spider",
+          "Roasted 0ktapus",
+          "Octo Tempest",
+          "Storm-0875",
+          "UNC3944"
+        ]
+      },
+      "related": [
+        {
+          "dest-uuid": "0c8ab3eb-df48-4b9c-ace7-beacaac81cc5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "0cf55441-b176-4332-89e7-2c4c7799d0ff",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "10d51417-ee35-4589-b1ff-b6df1c334e8d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "10ffac09-e42d-4f56-ab20-db94c67d76ff",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "15dbf668-795c-41e6-8219-f0447c0e64ce",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "1608f3e1-598a-42f4-a01a-2e252e81728f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "21875073-b0ee-49e3-9077-1e2a885359af",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "24769ab5-14bd-4f4e-a752-cfb185da53ee",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2aed01ad-3df3-4410-a8cb-11ea4ded587c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2d3f5b3c-54ca-4f4d-bb1f-849346d31230",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2db31dcd-54da-405d-acef-b9129b816ed6",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2dbbdcd5-92cf-44c0-aea2-fe24783a6bc3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "2f7f03bb-f367-4a5a-ad9b-310a12a48906",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "315f51f0-6b03-4c1e-bfb2-84740afb8e21",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "32901740-b42c-4fdd-bc02-345b5dc57082",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "3298ce88-1628-43b1-87d9-0b5336b193d7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "354a7f88-63fb-41b5-a801-ce3b377b36f1",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "40f5caa0-4cb7-4117-89fc-d421bb493df3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "438c967d-3996-4870-bfc2-3954752a1927",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "4fe28b27-b13c-453e-a386-c2ef362a573b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "50c44c34-3abb-48ae-9433-a2337de5b0bc",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "5282dd9a-d26d-4e16-88b7-7c0f4553daf4",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "57a3d31a-d04f-4663-b2da-7df8ec3f8c9d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "59096109-a1dd-463b-87e7-a8d110fe3a79",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "5e4a2073-9643-44cb-a0b5-e7f4048446c7",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "60b508a1-6a5e-46b1-821a-9f7b78752abf",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "6a5d222a-a7e0-4656-b110-782c33098289",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "707399d6-ab3e-4963-9315-d9d3818cd6a0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "72b74d71-8169-42aa-92e0-e7b04b9f5a08",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "731f4f55-b6d0-41d1-a7a9-072a66389aea",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7807d3a4-a885-4639-a786-c1ed41484970",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7bc57495-ea59-4380-be31-a64af124ef18",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7d77a07d-02fe-4e88-8bd9-e9c008c01bf0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "7dd95ff6-712e-4056-9626-312ea4ab4c5e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "837f9164-50af-4ac0-8219-379d8a74cefc",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "842976c7-f9c8-41b2-8371-41dc64fbe261",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "851e071f-208d-4c79-adc6-5974c85c78f3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8861073d-d1b8-4941-82ce-dce621d398f0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "8c32eb4d-805f-4fc5-bf60-c4d476c131b5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "92d7da27-2d91-488e-a00c-059dc162766d",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "947119be-4875-49aa-8247-776c34233063",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "954a1639-f2d6-407d-aef3-4917622ca493",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "970a3432-3237-47ad-bcca-7d8cbb217736",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a10641f4-87b4-45a3-a906-92a149cb2c27",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a2fdce72-04b2-409a-ac10-cc1695f4fce0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a64a820a-cb21-471f-920c-506a2ff04fa5",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "a9d4b653-6915-42af-98b2-5758c4ceee56",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "afc079f3-c0ea-4096-b75d-3f05338b7f60",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b17a1a56-e99c-403c-8948-561df0cffe81",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b1ccd744-3f78-4a0e-9bb2-2002057f7928",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b21c3b2d-02e6-45b1-980b-e69051040839",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b4409cd8-0da9-46e1-a401-a241afd4d1cc",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b5a8fb8b-4ff1-43e5-a1ad-75ae565f5175",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b76b2d94-60e4-4107-a903-4a3a7622fb3b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "b80d107d-fa0d-4b60-9684-b0433e8bdba0",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "bbde9781-60aa-4b8a-a911-895b0c1b3872",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "bf1b6176-597c-4600-bfcd-ac989670f96b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "cca0ccb6-a068-4574-a722-b1556f86833a",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "cd92d2b8-ce43-4666-9472-f1b4b9f4f8be",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ceaeb6d8-95ee-4da2-9d42-dc6aa6ca43ae",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "cf1c2504-433f-4c4e-a1f8-91de45a0318c",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "cff94884-3b1c-4987-a70b-6d5643c621c3",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "d4287702-e2f7-4946-bdfa-2c7f5aaa5032",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "defc1257-4db1-4fb3-8ef5-bb77f63146df",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "dfefe2ed-4389-4318-8762-f0272b350a1b",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "e01be9c5-e763-4caf-aeb7-000b416aef67",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "e358d692-23c0-4a31-9eb6-ecc13a8d7735",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "e49920b0-6c54-40c1-9571-73723653205f",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "e6919abc-99f9-4c6c-95a5-14761e7b2add",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "eb062747-2193-45de-8fa2-e62549c37ddf",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "ed7d0cb1-87a6-43b4-9f46-ef1bc56d6c68",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "edf91964-b26e-4b4a-9600-ccacd7d7df24",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f232fa7a-025c-4d43-abc7-318e81a73d65",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "f5d8eed6-48a9-4cdf-a3d7-d1ffa99c3d2a",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "fb75213f-cfb0-40bf-a02f-3bad93d6601e",
+          "type": "uses"
+        },
+        {
+          "dest-uuid": "fde19a18-e502-467f-be14-58c71b4e7f4b",
+          "type": "uses"
+        }
+      ],
+      "uuid": "44d37b89-a739-4810-9111-0d2617a8939b",
+      "value": "Scattered Spider - G1015"
+    }
+  ]
+}

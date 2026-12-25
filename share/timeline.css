@@ -1,0 +1,13 @@
+  .lbar { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; margin-bottom: 12px; }
+  .lbar label { display: flex; gap: 7px; align-items: center; cursor: pointer; color: var(--dim); }
+  .lbar select { background: var(--raise); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; }
+  #lanes { position: relative; }
+  .lchart { overflow: hidden; touch-action: pan-y; cursor: grab; } .lchart svg { display: block; }
+  @media print { .lchart svg { width: 100%; height: auto; } }
+  .ltick { fill: var(--dim); font: 12px var(--ui); }
+  .lcount { fill: #17141d; font: 700 11px var(--ui); pointer-events: none; }
+  .lname { cursor: pointer; } .lname text { fill: var(--text); font: 12.5px var(--mono); } .lname:hover text { fill: var(--pink); text-decoration: underline; }
+  .lmark { cursor: pointer; } .lmark:hover > :nth-child(2) { filter: brightness(1.25); }
+  .lmark:focus-visible, .lname:focus-visible { outline: 2px solid var(--pink); border-radius: 6px; }
+  .ltip { position: absolute; z-index: 4; background: var(--raise); border: 1px solid var(--line); border-radius: 10px; padding: 9px 13px; max-width: 420px; box-shadow: 0 12px 34px #0008; pointer-events: none; overflow-wrap: anywhere; }
+  .ltip > div + div { margin-top: 7px; }
